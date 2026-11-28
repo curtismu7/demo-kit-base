@@ -1,0 +1,39 @@
+[
+  {
+    "path": ".gitattributes",
+    "sha256": "d60f352d0db1404c70afb4bb8b2ca3fd1c610572aa40720e8a0b7baa7885418c",
+    "group": "G1"
+  },
+  {
+    "path": ".github/workflows/ci.yml",
+    "sha256": "1e3651a5fe04d81a8b11297389e91c76d0cea8d3dfb0cfafb67b382b185b1780",
+    "group": "G1"
+  },
+  {
+    "path": ".gitignore",
+    "sha256": "4d56952b0fb13bf8f9b6c13a6d4c34a075bac3af447636a1df4335d7576e2f97",
+    "group": "G1"
+  },
+  {
+    "path": "README.md",
+    "sha256": "422d727f4a83565bded1f15dbd2f7fca5f3c16e3c44545799701c6cedd3435ab",
+    "group": "seeded",
+    "seeded": true
+  },
+  {
+    "path": "package.json",
+    "sha256": "4dccf46e62d222b33f86fd6dd53863cd7a1e0c4757dbe3aac213e2566c67dc78",
+    "group": "seeded",
+    "seeded": true
+  },
+  {
+    "path": "scripts/base-sync.mjs",
+    "sha256": "d7906d90ac0996adf73eee41fff55eeeb10b472da4bbc29675c7192b1b1b3776",
+    "group": "G1"
+  },
+  {
+    "path": "scripts/conformance.mjs",
+    "sha256": "1864fa5e57410155457e9a510aef2315017d3bf3b4002c22ded4fefe300d0491",
+    "group": "G1"
+  }
+]
