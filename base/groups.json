@@ -1,0 +1,8 @@
+{
+  "groups": {
+    "G1": ["scripts/conformance.mjs", "scripts/base-sync.mjs", ".github/workflows/*.yml", ".gitattributes", ".gitignore"],
+    "G2": ["scripts/check-ui-patterns.sh"],
+    "G3": []
+  },
+  "seeded": ["package.json", "README.md"]
+}
